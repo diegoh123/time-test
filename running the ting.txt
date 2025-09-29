@@ -1,0 +1,14 @@
+cd /mnt/c/Users/Lenovo/Desktop/SneakySnake-/SneakySnake
+
+cd /mnt/d/codes/THESIS/SneakySnake-20250908T145216Z-1-001/SneakySnake
+
+cd /mnt/d/codes/THESIS/SneakySnake-20250908T145216Z-1-001/SneakySnake - time
+
+./main 0 100 100 100 30mil.txt 30000000 1 5
+
+
+#./main [DebugMode] [KmerSize] [ReadLength] [IterationNo] [ReadRefFile] [# of reads] [# of threads] [EditThreshold]
+
+./main 0 100 100 100 ERR240727_1_E2_30000Pairs.txt 30000 10 10
+
+./main 0 100 100 100 ERR240727_1_E2_30million.txt 30000 10 5
